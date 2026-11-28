@@ -8,7 +8,7 @@
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent#%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88"><img alt="Project Screenshots" src="https://img.shields.io/badge/Project_Screenshots-2A6B8A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
   <a href="mailto:raynaren86@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1A3A4A?style=flat-square&amp;logo=maildotru&amp;logoColor=white" /></a>
   <img alt="2026 MSc graduate; open to full-time roles" src="https://img.shields.io/badge/2026_MSc_Grad-Open_to_Full--Time-B8A06A?style=flat-square&amp;logoColor=white" />
-  <img alt="Hong Kong (Primary) · Shenzhen" src="https://img.shields.io/badge/Hong_Kong_%28Primary%29-Shenzhen-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
+  <img alt="Hong Kong · Shenzhen" src="https://img.shields.io/badge/Hong_Kong-Shenzhen-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
 </p>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
@@ -70,7 +70,7 @@ A local-first CLI for turning rough project ideas into agent-ready briefs, repos
 
 ## Current Direction
 
-Open to full-time roles in **AI Product Management** and **AI Product Operations** in **Hong Kong (primary)** and **Shenzhen**, focused on agent workflow products, productivity tools, process optimization, and data-quality governance.
+Open to full-time roles in **AI Product Management** and **AI Product Operations** in **Hong Kong** and **Shenzhen**, focused on agent workflow products, productivity tools, process optimization, and data-quality governance.
 
 ## Contact
 
