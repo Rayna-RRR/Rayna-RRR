@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://rayna-ren.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1A3A4A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" /></a>
   <a href="https://rayna-release-feedback-workbench.netlify.app/"><img alt="Workbench Static Demo" src="https://img.shields.io/badge/Workbench_Demo-2A6B8A?style=flat-square&amp;logo=netlify&amp;logoColor=white" /></a>
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md"><img alt="Usage Tutorial" src="https://img.shields.io/badge/Usage_Tutorial-2A6B8A?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" /></a>
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent#%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88"><img alt="Project Screenshots" src="https://img.shields.io/badge/Project_Screenshots-2A6B8A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
@@ -74,4 +75,4 @@ Open to full-time roles in **AI Product Management** and **AI Product Operations
 
 ## Contact
 
-[Email](mailto:raynaren86@gmail.com) · [GitHub](https://github.com/Rayna-RRR) · [Workbench usage tutorial](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md)
+[Portfolio](https://rayna-ren.netlify.app/) · [Email](mailto:raynaren86@gmail.com) · [GitHub](https://github.com/Rayna-RRR) · [Workbench usage tutorial](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md)
