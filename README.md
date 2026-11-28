@@ -7,33 +7,31 @@
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md"><img alt="Usage Tutorial" src="https://img.shields.io/badge/Usage_Tutorial-2A6B8A?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" /></a>
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent#%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88"><img alt="Project Screenshots" src="https://img.shields.io/badge/Project_Screenshots-2A6B8A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
   <a href="mailto:raynaren86@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1A3A4A?style=flat-square&amp;logo=maildotru&amp;logoColor=white" /></a>
-  <img alt="2027 Graduate Recruitment" src="https://img.shields.io/badge/2027_Graduate_Recruitment-B8A06A?style=flat-square&amp;logoColor=white" />
-  <img alt="Shenzhen first; open to Shanghai and Hong Kong" src="https://img.shields.io/badge/Shenzhen_first-Shanghai_%2F_Hong_Kong-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
+  <img alt="2026 MSc graduate; open to full-time roles" src="https://img.shields.io/badge/2026_MSc_Grad-Open_to_Full--Time-B8A06A?style=flat-square&amp;logoColor=white" />
+  <img alt="Hong Kong (Primary) · Shenzhen" src="https://img.shields.io/badge/Hong_Kong_%28Primary%29-Shenzhen-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
 </p>
 
 <p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
 ## About Me
 
-I build AI product workflows for complex, unstructured inputs—turning documents and user feedback into traceable decisions through rules, models, code, and human review.
+I design AI products and operating workflows that turn complex documents and user feedback into traceable, reviewable decisions. I connect problem framing, workflow design, data-quality controls, evaluation, and human review—from prototype to acceptance.
 
-My current work focuses on AI agents for long-document workflows and output-quality governance. I care not only about whether a model can produce an answer, but whether the result can be traced to evidence, reviewed by a human, and safely rejected when its support is insufficient.
+I graduated from Hong Kong Baptist University in October 2026 with an MSc in Artificial Intelligence and Digital Media, building on a data science background.
 
-I completed my MSc in Artificial Intelligence and Digital Media at Hong Kong Baptist University in October 2026, with a background in data science.
+## Core Focus
 
-## What I Work On
-
-- **Agent and workflow products:** breaking complex tasks into controlled steps across models, rules, programs, and human decisions.
-- **AI evaluation and quality loops:** evidence binding, badcase analysis, QA gates, human review, and reproducible run records.
-- **Product delivery:** problem framing, workflow design, PRDs, prototypes, validation plans, and public demos with explicit boundaries.
+- **Citation-grounded document agents:** Structure bid-document workflows, bind outputs to source passages, and block unsupported conclusions before human approval.
+- **Release feedback operations:** Consolidate 24–72-hour signals, cluster recurring issues, govern severity, and track whether fixes hold in the next observation window.
+- **Reliable human–AI delivery:** Route low-confidence, conflicting, or insufficiently supported outputs to HITL review, with safe fallback and auditable records.
 
 ## Industry Work
 
-### AI product internship · bid-document agent
+### AI Product Intern · Bid-Document Agent
 
 **Shenzhen Dowell Digital Technology Co., Ltd. (深圳笃威尔数字技术有限公司) · 2026.07–2026.09**
 
-I worked on AI workflows for long, high-stakes bid documents. My contributions included decomposing rule/model/program responsibilities, designing evidence and review boundaries, investigating badcases, and governing long-document outline generation with traceable artifacts and quality gates. A high-risk clause detection workflow I helped iterate was integrated into the product's main process.
+Contributed to workflow design and quality governance for long, high-stakes bid documents. I mapped responsibilities across rules, models, and code; defined evidence and review gates; investigated badcases; and improved traceability for outline generation. A high-risk clause detection flow I helped iterate was integrated into the product's core workflow.
 
 This is private industry work. No proprietary code, client documents, or internal datasets are published here.
 
@@ -43,13 +41,11 @@ This is private industry work. No proprietary code, client documents, or interna
 
 **[Interactive Netlify demo](https://rayna-release-feedback-workbench.netlify.app/)** · [Repository](https://github.com/Rayna-RRR/feedback-triage-agent) · [Local setup](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md) · Personal project
 
-An evidence-first workflow for monitoring feedback in the 24–72 hours after a release. The static demo uses pre-generated acceptance fixtures to show the risk overview, issue clusters, original evidence, review previews, and follow-up window comparisons. Task creation and server-side CSV import are unavailable in the demo. Review previews are limited to the current page and clear on reload.
-
-The full Python/FastAPI workbench runs locally and stores tasks as JSON files. The existing [Vercel preview](https://feedback-triage-agent.vercel.app/demo) uses temporary storage and may be unavailable in mainland China. The [PostgreSQL PR #14](https://github.com/Rayna-RRR/feedback-triage-agent/pull/14) remains unmerged, and the cloud database has yet to complete acceptance testing.
+An evidence-first workbench for monitoring user feedback in the 24–72 hours after a release. It clusters recurring issues, links each risk judgment to source evidence, routes uncertain cases to human review, and tracks whether signals improve in the next observation window. The public demo uses pre-generated acceptance fixtures; full data import and persisted reviews run locally.
 
 ### [AI App Feedback Analysis](https://github.com/Rayna-RRR/ai-app-feedback-analysis)
 
-A structured analysis of 30 public reviews across three AI apps, with 10+ annotation fields, a coding guide, QA checks, and product recommendations. It provides the labeling and quality baseline behind the feedback workbench; the small public sample is not treated as population-level evidence.
+Built a 14-field labeling and QA baseline from 30 public reviews across three AI apps, then used it to define issue taxonomy, priority rules, and acceptance fixtures for the feedback workbench. The sample demonstrates the method; it is not treated as market-level evidence.
 
 ### [Agent Instruction Smells](https://github.com/Rayna-RRR/agent-instruction-smells)
 
@@ -59,29 +55,22 @@ A bilingual, copyable catalog of bad-to-fixed examples for `AGENTS.md`, `CLAUDE.
 
 A local-first CLI for turning rough project ideas into agent-ready briefs, repository rules, task prompts, reusable skills, and run logs. It focuses on clearer context and safer, repeatable AI-assisted development workflows.
 
-## Paused Explorations
-
-- **Solar Sync — paused:** an embodied interaction prototype exploring how mouse, keyboard, and optional camera signals can share one deterministic control loop.
-- **情绪小怪物 — paused:** an early-stage emotional interaction concept; work stopped at problem discovery and MVP definition.
-
-Both explorations are paused and remain unvalidated.
-
 ## Product & Technical Radar
 
 | Layer | Current practice |
 | --- | --- |
-| Product | Problem framing, requirements, workflow design, PRDs, prototypes, validation plans |
-| Agent workflows | LLM applications, structured outputs, tool orchestration, prompt and artifact contracts |
-| Quality | Evidence binding, human-in-the-loop review, badcases, QA gates, evaluation harnesses |
-| Build | Python, FastAPI, TypeScript, HTML/CSS, GitHub Actions, Codex |
+| Product & operations | Problem framing, requirements, workflow design, PRDs, validation, and acceptance |
+| Agent workflows | Structured outputs, tool orchestration, prompt and artifact contracts, fallback design |
+| Quality governance | Citation grounding, HITL review, badcases, severity rules, evaluation harnesses |
+| Prototyping | Python, FastAPI, TypeScript, HTML/CSS, GitHub Actions |
 
 ## Education
 
-- **MSc, Artificial Intelligence and Digital Media** — Hong Kong Baptist University, 2025.09–2026.10; official graduation date: 2026.10.31.
+- **MSc, Artificial Intelligence and Digital Media** — Hong Kong Baptist University, Sep 2025–Oct 2026.
 
 ## Current Direction
 
-Seeking full-time roles in the 2027 graduate recruitment cycle across **AI Product Management** and **Product Operations for AI Applications**, with a focus on agent workflows, user feedback, data quality, and acceptance testing. I’m also open to **Data Operations and Data Quality** roles in Hong Kong. Shenzhen is my first choice, and I’m also considering Shanghai and Hong Kong.
+Open to full-time roles in **AI Product Management** and **AI Product Operations** in **Hong Kong (primary)** and **Shenzhen**, focused on agent workflow products, productivity tools, process optimization, and data-quality governance.
 
 ## Contact
 

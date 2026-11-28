@@ -7,25 +7,23 @@
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md"><img alt="使用教程" src="https://img.shields.io/badge/Usage_Tutorial-2A6B8A?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" /></a>
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent#%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88"><img alt="项目截图" src="https://img.shields.io/badge/Project_Screenshots-2A6B8A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
   <a href="mailto:raynaren86@gmail.com"><img alt="邮箱" src="https://img.shields.io/badge/Email-1A3A4A?style=flat-square&amp;logo=maildotru&amp;logoColor=white" /></a>
-  <img alt="2027 届求职" src="https://img.shields.io/badge/2027_Graduate_Recruitment-B8A06A?style=flat-square&amp;logoColor=white" />
-  <img alt="深圳优先，上海与香港可考虑" src="https://img.shields.io/badge/Shenzhen_first-Shanghai_%2F_Hong_Kong-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
+  <img alt="2026 年硕士毕业；开放全职机会" src="https://img.shields.io/badge/2026_MSc_Grad-Open_to_Full--Time-B8A06A?style=flat-square&amp;logoColor=white" />
+  <img alt="香港优先 · 深圳" src="https://img.shields.io/badge/Hong_Kong_%28Primary%29-Shenzhen-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
 </p>
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
 ## 关于我
 
-我主要关注如何把复杂、非结构化的业务输入拆成可控制的 AI 产品工作流，并通过规则、模型、程序与人工复核，将输出变成可追溯、可判断、可继续验证的产品结果。
+我设计 AI 产品与运营工作流，把复杂文档和用户反馈转化为可追溯、可复核的业务判断。实践覆盖问题定义、流程设计、数据质量、效果评测与人工复核，并通过可验收原型验证完整闭环。
 
-目前的实践集中在长文档 Agent 与 AI 输出质量治理。我在意模型能否生成结果，也在意结论能否回到原始证据、能否由人工复核，以及证据不足时能否安全暴露失败。
+2026 年 10 月毕业于香港浸会大学人工智能与数字媒体理学硕士项目，具备数据科学背景。
 
-已于 2026 年 10 月完成香港浸会大学人工智能与数字媒体理学硕士学业，具备数据科学背景。
+## 核心方向
 
-## 我关注的方向
-
-- Agent / Workflow 产品：将复杂任务拆为模型、规则、程序和人工判断共同参与的受控流程。
-- AI 效果评测与质量闭环：证据绑定、badcase、QA 门禁、人工复核与可复现运行记录。
-- 产品落地：问题定义、工作流设计、PRD、原型、验证方案，以及边界清晰的公开 Demo。
+- **长文档 Agent 与原文溯源：**拆分招投标文档处理链路，将输出绑定原文证据，并通过 Citation Grounding 阻断无依据结论。
+- **发版反馈运营：**汇总发版后 24–72 小时反馈，聚合同类问题、治理严重程度，并在后续窗口验证风险是否改善。
+- **可靠人机协同：**将低置信度、规则冲突或证据不足的输出转入人工复核，提供安全回退与可审计记录。
 
 ## 真实业务实践
 
@@ -33,7 +31,7 @@
 
 **深圳笃威尔数字技术有限公司 · 2026.07–2026.09**
 
-曾参与长文本、高风险招投标文档的 AI 工作流与输出质量治理，包括拆分规则、模型与程序职责，设计证据和复核边界，核查 badcase，并通过可追溯产物与质量门禁治理长文档大纲生成。其中参与迭代的高风险条款识别链路已合入产品主流程。
+参与高风险、长文本招投标文档的工作流设计与质量治理：拆分规则、模型和程序职责，定义证据与人工复核门禁，分析 badcase，并提升大纲生成的可追溯性。参与迭代的高风险条款识别链路已接入产品主流程。
 
 该部分属于企业内部项目；本主页不会公开公司代码、客户文档或内部数据。
 
@@ -43,13 +41,11 @@
 
 **[Netlify 静态交互演示](https://rayna-release-feedback-workbench.netlify.app/)** · [项目仓库](https://github.com/Rayna-RRR/feedback-triage-agent) · [本地使用教程](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md) · 个人项目
 
-面向产品发版后 24–72 小时的反馈风险发现、复核与回看。静态演示使用预生成的验收样例，可查看风险总览、问题簇和原始证据，预览人工复核，并比较后续窗口。任务创建和 CSV 导入表单仅供查看，复核结果仅在当前页面预览，刷新即清除。
-
-完整 Python/FastAPI 工作台可在本地运行，任务保存在本机 JSON 文件中。原有 [Vercel 临时预览](https://feedback-triage-agent.vercel.app/demo) 使用临时存储，中国大陆网络环境可能无法访问。[PostgreSQL PR #14](https://github.com/Rayna-RRR/feedback-triage-agent/pull/14) 尚未合并，云端数据库尚未验收。
+面向发版后 24–72 小时用户反馈的证据优先工作台。聚合同类问题，将每项风险判断关联到原始反馈，对不确定案例发起人工复核，并在后续窗口验证风险是否改善。公开 Demo 使用预生成验收样例；完整数据导入与复核持久化在本地运行。
 
 ### [AI 应用用户反馈分析](https://github.com/Rayna-RRR/ai-app-feedback-analysis)
 
-围绕三款 AI 应用的 30 条公开评论，设计 10+ 结构化字段，形成编码指南、QA 检查与产品建议，并为反馈工作台提供标签和质量基线。小规模公开样本不外推为整体用户结论。
+基于三款 AI 应用的 30 条公开评论，建立 14 字段标注与 QA 基线，并据此形成问题分类、优先级规则和工作台验收样例。该样本用于展示分析方法，不外推为市场整体结论。
 
 ### [Agent Instruction Smells](https://github.com/Rayna-RRR/agent-instruction-smells)
 
@@ -59,29 +55,22 @@
 
 把粗略项目想法整理为 Agent 可执行的项目简报、仓库规则、任务提示词、可复用 Skill 与运行日志的本地 CLI，重点提升 AI 辅助开发中的上下文清晰度、边界与可复现性。
 
-## 暂停探索
-
-- **Solar Sync（已暂停）：**探索鼠标、键盘与可选摄像头信号如何进入同一确定性控制闭环的具身交互原型。
-- **情绪小怪物（已暂停）：**停留在问题探索与 MVP 定义阶段的情绪交互概念。
-
-两项探索均已暂停，尚未完成产品验证。
-
 ## 产品与技术雷达
 
 | 层级 | 当前实践 |
 | --- | --- |
-| 产品 | 问题定义、需求分析、工作流设计、PRD、原型与验证方案 |
-| Agent 工作流 | LLM 应用、结构化输出、工具编排、Prompt / Artifact 契约 |
-| 质量治理 | 证据绑定、人工复核、badcase、QA 门禁与评测集 |
-| 构建能力 | Python、FastAPI、TypeScript、HTML/CSS、GitHub Actions、Codex |
+| 产品与运营 | 问题定义、需求分析、工作流设计、PRD、验证与验收 |
+| Agent 工作流 | 结构化输出、工具编排、Prompt / Artifact 契约与安全回退 |
+| 质量治理 | 原文溯源、人工复核、badcase、严重度规则与评测集 |
+| 原型构建 | Python、FastAPI、TypeScript、HTML/CSS、GitHub Actions |
 
 ## 教育经历
 
-- **香港浸会大学｜人工智能与数字媒体｜理学硕士**，2025.09–2026.10；正式毕业日期：2026.10.31。
+- **香港浸会大学｜人工智能与数字媒体｜理学硕士**，2025.09–2026.10。
 
 ## 当前方向
 
-关注 2027 届正式岗位，方向为 **AI 应用产品**与 **AI 产品运营**，重点包括 Agent 工作流、用户反馈、数据质量和验收验证。香港也关注数据运营与数据质量岗位。深圳优先，也考虑上海与香港。
+目前求职**香港（优先）**与**深圳**的 **AI 应用产品经理 / AI 产品运营**全职岗位，聚焦 Agent 工作流、效率工具、流程优化与数据质量治理。
 
 ## 联系方式
 
