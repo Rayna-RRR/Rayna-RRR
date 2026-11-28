@@ -8,7 +8,7 @@
   <a href="https://github.com/Rayna-RRR/feedback-triage-agent#%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88"><img alt="项目截图" src="https://img.shields.io/badge/Project_Screenshots-2A6B8A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
   <a href="mailto:raynaren86@gmail.com"><img alt="邮箱" src="https://img.shields.io/badge/Email-1A3A4A?style=flat-square&amp;logo=maildotru&amp;logoColor=white" /></a>
   <img alt="2026 年硕士毕业；开放全职机会" src="https://img.shields.io/badge/2026_MSc_Grad-Open_to_Full--Time-B8A06A?style=flat-square&amp;logoColor=white" />
-  <img alt="Hong Kong · Shenzhen" src="https://img.shields.io/badge/Hong_Kong-Shenzhen-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
+  <img alt="香港 · 深圳" src="https://img.shields.io/badge/%E9%A6%99%E6%B8%AF-%E6%B7%B1%E5%9C%B3-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
 </p>
 
 <p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
@@ -70,7 +70,7 @@
 
 ## 当前方向
 
-目前求职地点为 **Hong Kong** 与 **Shenzhen**，目标岗位为 **AI 应用产品经理** 与 **AI 产品运营**，聚焦 Agent 工作流、效率工具、流程优化与数据质量治理。
+目前求职地点为 **香港** 与 **深圳**，目标岗位为 **AI 应用产品经理** 与 **AI 产品运营**，聚焦 Agent 工作流、效率工具、流程优化与数据质量治理。
 
 ## 联系方式
 
