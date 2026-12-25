@@ -1,78 +1,64 @@
 <p align="center">
-  <img src="assets/profile-hero.png" width="100%" alt="Rayna — AI 产品、Agent 工作流与效果评测" />
+  <a href="https://rayna-ren.netlify.app/">
+    <img src="assets/profile-hero.png" width="100%" alt="Rayna — 代码仓库、原型与流程构思记录" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://rayna-ren.netlify.app/"><img alt="主作品集" src="https://img.shields.io/badge/Portfolio-1A3A4A?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://rayna-release-feedback-workbench.netlify.app/"><img alt="工作台静态演示" src="https://img.shields.io/badge/Workbench_Demo-2A6B8A?style=flat-square&amp;logo=netlify&amp;logoColor=white" /></a>
-  <a href="https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md"><img alt="使用教程" src="https://img.shields.io/badge/Usage_Tutorial-2A6B8A?style=flat-square&amp;logo=readthedocs&amp;logoColor=white" /></a>
-  <a href="https://github.com/Rayna-RRR/feedback-triage-agent#%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88"><img alt="项目截图" src="https://img.shields.io/badge/Project_Screenshots-2A6B8A?style=flat-square&amp;logo=github&amp;logoColor=white" /></a>
-  <a href="mailto:raynaren86@gmail.com"><img alt="邮箱" src="https://img.shields.io/badge/Email-1A3A4A?style=flat-square&amp;logo=maildotru&amp;logoColor=white" /></a>
-  <img alt="2026 年硕士毕业；开放全职机会" src="https://img.shields.io/badge/2026_MSc_Grad-Open_to_Full--Time-B8A06A?style=flat-square&amp;logoColor=white" />
-  <img alt="香港 · 深圳" src="https://img.shields.io/badge/%E9%A6%99%E6%B8%AF-%E6%B7%B1%E5%9C%B3-3F7F78?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" />
+  <a href="https://rayna-ren.netlify.app/"><strong>作品集（中文）</strong></a> ·
+  <a href="https://rayna-ren.netlify.app/projects/">案例目录</a> ·
+  <a href="README.md">English</a> / <strong>简体中文</strong>
 </p>
 
-<p align="center"><a href="README.md">English</a> · <strong>简体中文</strong></p>
+这里放自己写过的代码仓库、小原型和流程笔记。大多从一个具体卡住的环节起头，试着改一条规则或交接方式，再看看结果有没有真的变好。
 
-## 关于我
+---
 
-我设计 AI 产品与运营工作流，把复杂文档和用户反馈转化为可追溯、可复核的业务判断。实践覆盖问题定义、流程设计、数据质量、效果评测与人工复核，并通过可验收原型验证完整闭环。
+## 主要仓库与进展
 
-2026 年 10 月毕业于香港浸会大学人工智能与数字媒体理学硕士项目，具备数据科学背景。
+### 1. [AS USUAL 一切如常｜审批流程模拟](https://github.com/Rayna-RRR/as-usual)
 
-## 核心方向
+**当前进展：** `v1.0.0` 已发布 · [中文试玩](https://rayna-rrr.github.io/as-usual/?lang=zh) · [Play (EN)](https://rayna-rrr.github.io/as-usual/?lang=en) · [方法与分析报告](https://github.com/Rayna-RRR/as-usual/blob/main/docs/case-study/approval-substitution.zh-CN.md)
 
-- **长文档 Agent 与原文溯源：** 拆分招投标文档处理链路，将输出绑定原文证据，并通过 Citation Grounding 阻断无依据结论。
-- **发版反馈运营：** 汇总发版后 24–72 小时反馈，聚合同类问题、治理严重程度，并在后续窗口验证风险是否改善。
-- **可靠人机协同：** 将低置信度、规则冲突或证据不足的输出转入人工复核，提供安全回退与可审计记录。
+- **核心问题：** 为什么更快的审批流程，反而可能带来更多返工？
+- **实现思路：** 搭建中英双语审批模拟游戏，在各工位补齐排队耗时监控，调节参数时即时反馈处理耗时与出错风险；将管理层加签改为游戏中自然触发，并保留权限说明与回放入口。
+- **对照结果（`v1.0.0`）：** 在会议 1 档、自动化 70%、两道部门审批的起始配置及上下两级检查内容相同的模拟条件下，对 **30 批配对模拟公文** 做对照：接受管理层加签并撤掉一道部门审批后，平均办结时间由 **23.9 分钟降至 14.3 分钟**，返工件占比由 **1.8% 升至 3.3%**。落到真实流程前仍需核查两级审核拦截的是否为同类错误。
 
-## 真实业务实践
+### 2. [发版反馈工作台｜Release Feedback Risk Workbench](https://github.com/Rayna-RRR/feedback-triage-agent)
 
-### AI 产品实习 · 招投标智能体
+**当前进展：** `main` 分支支持本地完整运行（JSON 文件保存）；Netlify 提供静态验收样例预览；PostgreSQL [PR #14](https://github.com/Rayna-RRR/feedback-triage-agent/pull/14) 未合并，云端方案暂停  
+[交互样例](https://rayna-release-feedback-workbench.netlify.app/demo/) · [本地使用教程](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md) · [上游 30 条评论研究](https://github.com/Rayna-RRR/ai-app-feedback-analysis) · [防漏判修复记录（PR #13）](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/ai_app_feedback/content_loss_fix_2026-11-05/README.md)
 
-**深圳笃威尔数字技术有限公司 · 2026.07–2026.09**
+- **核心问题：** 如何把发版后 24 / 48 / 72 小时分散的用户反馈，收口成可回溯原话、可分派复核、可在下一窗口复查的风险闭环？
+- **实现思路：** 将上游基于 [3 款 AI 应用 30 条公开评论](https://github.com/Rayna-RRR/ai-app-feedback-analysis) 沉淀的 14 字段标注规范与人工 QA 基线整合进 Python / FastAPI 工作台，让每条风险判断绑定原始反馈与复核留痕。
+- **验证情况：**
+  - 同批 30 条评论的初筛草稿产出时间从手工约 **1 小时** 缩短至工作台约 **2 分钟**。
+  - PR #13 对疑似已写／已存内容消失且恢复未确认的反馈强制转入 P0 人工复核；在 **15 条易误判对抗样本** 回测中，5 条 P0 急件识别由 **3/5 升至 5/5**（小样本诊断评测，非生产准确率）。
 
-参与高风险、长文本招投标文档的工作流设计与质量治理：拆分规则、模型和程序职责，定义证据与人工复核门禁，分析 badcase，并提升大纲生成的可追溯性。参与迭代的高风险条款识别链路已接入产品主流程。
+### 3. [Agent Instruction Smells](https://github.com/Rayna-RRR/agent-instruction-smells)
 
-该部分属于企业内部项目；本主页不会公开公司代码、客户文档或内部数据。
+**当前进展：** 8 类双语案例库持续留档 · [简体中文](https://github.com/Rayna-RRR/agent-instruction-smells/blob/main/README.zh-CN.md) · [English](https://github.com/Rayna-RRR/agent-instruction-smells)
 
-## 精选项目
+- **构思记录：** 整理 `AGENTS.md`、`CLAUDE.md`、`SKILL.md` 等编码 Agent 规则文件中的 8 类常见坏味道（指令冲突、过期命令、上下文冗余、不安全捷径、复核边界模糊），附可直接参考的修改前后对照。
 
-### [AI 发版反馈风险工作台](https://github.com/Rayna-RRR/feedback-triage-agent)
+### 4. [Agent Project Lab](https://github.com/Rayna-RRR/agent-project-lab)
 
-**[Netlify 静态交互演示](https://rayna-release-feedback-workbench.netlify.app/)** · [项目仓库](https://github.com/Rayna-RRR/feedback-triage-agent) · [本地使用教程](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md) · 个人项目
+**当前进展：** `v0.2.2` 已发布，CI 通过 · [项目仓库](https://github.com/Rayna-RRR/agent-project-lab)
 
-面向发版后 24–72 小时用户反馈的证据优先工作台。聚合同类问题，将每项风险判断关联到原始反馈，对不确定案例发起人工复核，并在后续窗口验证风险是否改善。公开 Demo 使用预生成验收样例；完整数据导入与复核持久化在本地运行。
+- **构思记录：** 本地优先 CLI，把动态项目背景（`PROJECT_BRIEF.md`）、稳定仓库约束（`AGENTS.md`）、任务清单（`TASKS.md`）与运行日志分层落盘，减少跨会话交接时的信息丢失与文档过期。
 
-### [AI 应用用户反馈分析](https://github.com/Rayna-RRR/ai-app-feedback-analysis)
+---
 
-基于三款 AI 应用的 30 条公开评论，建立 14 字段标注与 QA 基线，并据此形成问题分类、优先级规则和工作台验收样例。该样本用于展示分析方法，不外推为市场整体结论。
+## 流程手记与早期原型归档
 
-### [Agent Instruction Smells](https://github.com/Rayna-RRR/agent-instruction-smells)
+- **[招投标文档审核流程手记](https://rayna-ren.netlify.app/projects/bid-document-agent/)** *（仅公开脱敏方法记录，不涉及内部源码与文档）* — 分两条线记录实践：（1）**废标筛查**，将逐字引文提取与校验从提示词移交给确定性程序，早期 `v0.9.2` 已接入主流程，后续快照通过 **117 项专项离线测试**；（2）**分包核查**，逐条核查 **5 份文件中的 99 条异常** 并对照原表修订拆表规则，同批 5 份文件两轮运行的各标段标签一致率为 **98.98%–100%**（跨轮一致性检查，与准确率分开口径）。
+- **[活动运营决策模拟器](https://github.com/Rayna-RRR/dave-liveops-simulator)** *（合成数据原型归档）* — 用合成数据串联目标圈层、活动配置、方案对比与指标权衡复盘。
+- **[废土避难所值勤管理器](https://github.com/Rayna-RRR/wasteland-shelter-demo)** *（小程序原型 · [浏览器预览](https://rayna-rrr.github.io/wasteland-shelter-demo/web-demo/)）* — 将单次派遣结果与日终维护开销分离的资源循环原型。
+- **[Gamelytics 数据看板](https://github.com/Rayna-RRR/gamelytics-dashboard)** *（数据分析归档）* — 围绕公开 A/B 样本中主指标分歧与放量护栏的分析记录。
 
-面向 `AGENTS.md`、`CLAUDE.md`、`SKILL.md` 等 Agent 规则文件的中英双语坏味道案例库，提供冲突、过期命令、上下文膨胀、不安全捷径等问题的 bad-to-fixed 示例。
+---
 
-### [Agent Project Lab](https://github.com/Rayna-RRR/agent-project-lab)
-
-把粗略项目想法整理为 Agent 可执行的项目简报、仓库规则、任务提示词、可复用 Skill 与运行日志的本地 CLI，重点提升 AI 辅助开发中的上下文清晰度、边界与可复现性。
-
-## 产品与技术雷达
-
-| 层级 | 当前实践 |
-| --- | --- |
-| 产品与运营 | 问题定义、需求分析、工作流设计、PRD、验证与验收 |
-| Agent 工作流 | 结构化输出、工具编排、Prompt / Artifact 契约与安全回退 |
-| 质量治理 | 原文溯源、人工复核、badcase、严重度规则与评测集 |
-| 原型构建 | Python、FastAPI、TypeScript、HTML/CSS、GitHub Actions |
-
-## 教育经历
-
-- **香港浸会大学｜人工智能与数字媒体｜理学硕士**，2025.09–2026.10。
-
-## 当前方向
-
-目前求职地点为 **香港** 与 **深圳**，目标岗位为 **AI 应用产品经理** 与 **AI 产品运营**，聚焦 Agent 工作流、效率工具、流程优化与数据质量治理。
-
-## 联系方式
-
-[主作品集](https://rayna-ren.netlify.app/) · [邮箱](mailto:raynaren86@gmail.com) · [GitHub](https://github.com/Rayna-RRR) · [工作台使用教程](https://github.com/Rayna-RRR/feedback-triage-agent/blob/main/docs/usage.md)
+<p align="center">
+  <a href="https://rayna-ren.netlify.app/">作品集（中文）</a> ·
+  <a href="README.md">English</a>
+</p>
